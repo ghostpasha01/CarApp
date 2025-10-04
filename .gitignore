@@ -1,0 +1,55 @@
+# Git repository'sini başlat
+git init
+
+# .gitignore dosyası oluştur (önemli!)
+cat > .gitignore << 'EOF'
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+*.egg-info/
+.eggs/
+
+# Node
+node_modules/
+dist/
+build/
+.next/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Database
+*.db
+*.sqlite
+postgres_data/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Docker
+.dockerignore
+EOF
+
+# İlk commit'i yap
+git add .
+git config user.name "yusufozturk"
+git config user.email "yo632228@gmail.com"
+git commit -m "Initial commit"
